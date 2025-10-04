@@ -1,0 +1,11 @@
+CREATE DATABASE IF NOT EXISTS treznetwork CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
+USE treznetwork;
+
+CREATE TABLE IF NOT EXISTS contacts (
+  id INT UNSIGNED AUTO_INCREMENT PRIMARY KEY,
+  name VARCHAR(191) NOT NULL,
+  email VARCHAR(191) NOT NULL,
+  message TEXT NOT NULL,
+  created_at DATETIME NOT NULL,
+  INDEX (email)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;

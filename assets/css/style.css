@@ -1,0 +1,186 @@
+/* ===============================
+   TrezNetwork Custom Styles
+   =============================== */
+
+/* General */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f8f9fa;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* Navbar */
+.navbar {
+  padding: 0.8rem 1rem;
+  transition: background 0.3s ease, box-shadow 0.3s ease;
+}
+.navbar .navbar-brand img {
+  height: 45px;
+  width: auto;
+}
+.navbar .nav-link {
+  margin-left: 1rem;
+  font-weight: 500;
+  color: #333;
+  transition: color 0.3s ease;
+}
+.navbar .nav-link:hover,
+.navbar .nav-link.active {
+  color: #0d6efd; /* Bootstrap Primary Blue */
+}
+
+/* Hero Sections */
+.about-hero {
+  background: url('/assets/images/about-bg.jpg') center/cover no-repeat;
+  padding: 100px 0;
+  text-align: center;
+  color: #fff;
+  position: relative;
+}
+.about-hero::after {
+  content: "";
+  position: absolute;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  background: rgba(0, 0, 0, 0.45);
+}
+.about-hero h1,
+.about-hero p {
+  position: relative;
+  z-index: 2;
+}
+
+/* Icon Boxes (Mission, Vision, Values) */
+.icon-box {
+  padding: 30px;
+  border-radius: 12px;
+  background: #fff;
+  border: 1px solid #e0e0e0;
+  text-align: center;
+  transition: 0.3s ease;
+}
+.icon-box i {
+  margin-bottom: 15px;
+  color: #0d6efd;
+}
+.icon-box:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+}
+
+/* Team Cards */
+.card img {
+  object-fit: cover;
+}
+.card .card-footer {
+  background: #fff;
+  border-top: none;
+}
+.card .btn {
+  border-radius: 20px;
+  padding: 4px 12px;
+}
+
+/* Footer */
+footer {
+  background-color: #111;
+  color: #bbb;
+  font-size: 0.95rem;
+}
+footer h5 {
+  color: #fff;
+  margin-bottom: 1rem;
+}
+footer p {
+  margin-bottom: 0.5rem;
+}
+footer a {
+  color: #bbb;
+  transition: color 0.3s ease;
+}
+footer a:hover {
+  color: #0d6efd;
+}
+footer hr {
+  border-top: 1px solid #333;
+}
+footer .fs-4 {
+  transition: transform 0.3s ease;
+}
+footer .fs-4:hover {
+  transform: scale(1.2);
+  color: #0d6efd !important;
+}
+
+/* Buttons */
+.btn-primary {
+  border-radius: 30px;
+  padding: 10px 20px;
+}
+.btn-primary:hover {
+  background-color: #0056b3;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .about-hero {
+    padding: 70px 20px;
+  }
+  .navbar .nav-link {
+    margin-left: 0;
+    padding: 10px;
+  }
+}
+/* =======================================
+   Light / Dark Mode Theme Styles
+   ======================================= */
+
+/* Default (Light Mode) */
+:root {
+  --bg-color: #f8f9fa;
+  --text-color: #333;
+  --card-bg: #fff;
+  --footer-bg: #111;
+  --footer-text: #bbb;
+  --link-color: #0d6efd;
+}
+
+/* Dark Mode */
+body.dark-mode {
+  --bg-color: #181a1b;
+  --text-color: #e4e6eb;
+  --card-bg: #242526;
+  --footer-bg: #000;
+  --footer-text: #aaa;
+  --link-color: #4dabf7;
+}
+
+/* Apply Variables */
+body {
+  background-color: var(--bg-color);
+  color: var(--text-color);
+}
+
+.card,
+.icon-box {
+  background-color: var(--card-bg);
+  color: var(--text-color);
+  border: 1px solid rgba(255,255,255,0.1);
+}
+
+.navbar {
+  background-color: var(--card-bg) !important;
+}
+
+footer {
+  background-color: var(--footer-bg) !important;
+  color: var(--footer-text);
+}
+footer h5,
+footer a {
+  color: var(--footer-text);
+}
+footer a:hover {
+  color: var(--link-color);
+}
